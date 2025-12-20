@@ -9,7 +9,7 @@ export const useAuth = () => {
 };
 
 
-const API_URL = 'https://expense-tracker-site-k2x2.onrender.com';
+const API_URL = 'https://expense-tracker-site-k2x2.onrender.com/api/users/';
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
