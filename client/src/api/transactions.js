@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'https://expense-tracker-backend-qp7x.onrender.com';
+const API_URL = 'https://expense-tracker-site-k2x2.onrender.com';
 
 const api = axios.create({
   baseURL: API_URL,
