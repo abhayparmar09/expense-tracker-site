@@ -27,7 +27,7 @@ export const AuthProvider = ({ children }) => {
   // Register User
   const register = async (userData) => {
     try {
-      const response = await axios.post(API_URL + 'register', userData);
+      const response = await axios.post(API_URL + '/register', userData);
       if (response.data.token) {
         localStorage.setItem('user', JSON.stringify(response.data));
         setUser(response.data);
@@ -43,7 +43,7 @@ export const AuthProvider = ({ children }) => {
   // Login User
   const login = async (userData) => {
     try {
-      const response = await axios.post(API_URL + 'login', userData);
+      const response = await axios.post(API_URL + '/login', userData);
       if (response.data.token) {
         localStorage.setItem('user', JSON.stringify(response.data));
         setUser(response.data);
