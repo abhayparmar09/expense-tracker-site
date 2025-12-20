@@ -9,7 +9,7 @@ export const useAuth = () => {
 };
 
 
-const API_URL = 'http://localhost:5000/api/users/'; 
+const API_URL = 'https://expense-tracker-backend-qp7x.onrender.com'; 
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
