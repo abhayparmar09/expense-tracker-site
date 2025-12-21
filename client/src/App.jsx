@@ -17,7 +17,7 @@ const App = () => {
     <div className="w-full min-h-screen bg-white selection:bg-purple-100 selection:text-purple-900">
       <Router>
         <AuthProvider>
-           <ToastContainer position="top-center" autoClose={3000} hideProgressBar={false} /> 
+           
 
           <Routes>
             <Route path="/" element={<LandingPage />} />
