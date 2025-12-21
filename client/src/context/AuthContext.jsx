@@ -31,7 +31,7 @@ export const AuthProvider = ({ children }) => {
       if (response.data.token) {
         localStorage.setItem('user', JSON.stringify(response.data));
         setUser(response.data);
-        toast.success('Registration successful!');
+        
         return true;
       }
     } catch (error) {
@@ -47,7 +47,7 @@ export const AuthProvider = ({ children }) => {
       if (response.data.token) {
         localStorage.setItem('user', JSON.stringify(response.data));
         setUser(response.data);
-        toast.success('Login successful!');
+       
         return true;
       }
     } catch (error) {
@@ -60,7 +60,7 @@ export const AuthProvider = ({ children }) => {
   const logout = () => {
     localStorage.removeItem('user');
     setUser(null);
-    toast.info('Logged out successfully!');
+   
   };
 
   const value = {
